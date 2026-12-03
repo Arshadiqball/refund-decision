@@ -1,0 +1,8 @@
+{
+  "options": [
+    "approve",
+    "deny",
+    "needs-policy"
+  ],
+  "chosen": "needs-policy"
+}
